@@ -12,3 +12,4 @@ learns to predict customer purchases.
 ## How to run
 pip install matplotlib numpy
 python main.py
+
