@@ -1,4 +1,4 @@
-# Neural Network Formula Simulator
+# Formula_Simulator-Neural_Network
 
 Interactive Python simulator showing how a single neuron
 learns to predict customer purchases.
